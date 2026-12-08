@@ -34,7 +34,7 @@ COLORS = {
     "tip":       "#d4af37",
     "cartridge": "#d4af37",
     "cap":       "#d4af37",
-    "pen":       "#f39c12",
+    "pen":       "#d4af37",
 }
 
 X_MAKER, X_QC, X_BIN          = 1.5, 3.5, 5.5
