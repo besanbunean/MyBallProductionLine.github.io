@@ -31,7 +31,7 @@ random.seed(42)
 COMPONENT_TYPES = ["barrel", "tip", "cartridge", "cap"]
 COLORS = {
     "barrel":    "#d4af37",
-    "tip":       "#9b59b6",
+    "tip":       "#d4af37",
     "cartridge": "#d4af37",
     "cap":       "#e74c3c",
     "pen":       "#f39c12",
