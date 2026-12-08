@@ -33,7 +33,7 @@ COLORS = {
     "barrel":    "#d4af37",
     "tip":       "#d4af37",
     "cartridge": "#d4af37",
-    "cap":       "#e74c3c",
+    "cap":       "#d4af37",
     "pen":       "#f39c12",
 }
 
